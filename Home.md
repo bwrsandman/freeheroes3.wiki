@@ -2,10 +2,10 @@
 
 ## Filetypes
 
-# Data
+### Data
 * [LOD files](LODfiles) (WIP)
 * [SND files](SNDfiles) (WIP)
 * [VID files](VIDfiles)
 
-# Maps
+### Maps
 * [H3M files](H3Mfiles) (WIP)

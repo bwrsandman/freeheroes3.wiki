@@ -73,7 +73,7 @@ def unpack_vid_file(vid_filepath):
     )
     vid_files = list(map(VidFile, headers_raw))
     for i in range(len(vid_files)):
-        start = headers[i].fileindex
+        start = vid_files[i].fileindex
         end = len(data) if i + 1 == num_files else vid_files[i + 1].fileindex
         vid_files[i].data = data[start:end]
     return vid_files

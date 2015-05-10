@@ -1,6 +1,6 @@
 # VID Files
 
-These files pack BINK and SMK videos in a sort of tar format.
+These files pack [Bink (bnk)](https://en.wikipedia.org/wiki/Bink_Video) and [Smacker (smk)](https://en.wikipedia.org/wiki/Smacker_video) videos in a sort of tar format.
 
 ## Structure
 The first 4 bytes declare how many files are packed. There will be that many declarations before the data stream.

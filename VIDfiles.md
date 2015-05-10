@@ -52,7 +52,9 @@ class VidFile():
         self.fileindex = int.from_bytes(raw_fileindex, endianness)
     
     def __repr__(self):
-        return "filename: %s, fileindex: 0x%X" % (self.filename, self.fileindex)
+        return "filename: %s, fileindex: 0x%X" % (
+            self.filename, self.fileindex
+        )
 
 def unpack_vid_file(vid_filepath):
     """Read a .vid file and return an array of interpreted data

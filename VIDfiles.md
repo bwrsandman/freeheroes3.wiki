@@ -59,7 +59,7 @@ class VidFile():
 def unpack_vid_file(vid_filepath):
     """Read a .vid file and return an array of interpreted data
     To write the files run: 
-    `for header in headers: open(header.filename, "wb").write(header.data)`
+    `for vid in vid_files: open(vid.filename, "wb").write(vid.data)`
 
     :param str vid_filepath: File path of a .vid file
     :return list of VidFile: List of unpacked file data and metadata

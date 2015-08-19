@@ -1,5 +1,7 @@
 # Freeheroes3 Analysis
 
+*The project [vcmi](https://github.com/vcmi/vcmi) has already analysed the objects used.*
+
 ## Filetypes
 
 ### Data
